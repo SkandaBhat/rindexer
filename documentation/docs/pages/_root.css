@@ -1,0 +1,25 @@
+/*
+ * The homepage install command is one nowrap line inside a centered column.
+ * Below the md breakpoint that line is wider than the viewport, and the docs
+ * column clips it. Keep the block in the column and wrap the line at spaces.
+ */
+@media (max-width: 767px) {
+  [data-layout="minimal"] [data-v-content] [data-v-code-container] {
+    align-self: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  [data-layout="minimal"] [data-v-content] [data-v-code-container] pre,
+  [data-layout="minimal"] [data-v-content] [data-v-code-container] code {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  [data-layout="minimal"] [data-v-content] [data-v-code-container] .line {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}

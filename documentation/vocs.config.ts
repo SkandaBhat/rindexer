@@ -1,22 +1,20 @@
-import { defineConfig } from "vocs";
+import { defineConfig } from "vocs/config";
 
 export default defineConfig({
+  baseUrl: "https://rindexer.xyz",
+  srcDir: "docs",
   renderStrategy: "full-static",
-  head: (
-    <>
-      <meta property="og:type" content="website" />
-      <meta
-        property="og:title"
-        content="rindexer · A lighting-fast multi chain indexing solution written in Rust"
-      />
-      <meta property="og:image" content="https://rindexer.xyz/favicon.png" />
-      <meta property="og:url" content="https://rindexer.xyz" />
-      <meta
-        property="og:description"
-        content="Build scalable, efficient, and secure blockchain indexing solutions for modern decentralized applications."
-      />
-    </>
-  ),
+  head: {
+    meta: {
+      ogType: "website",
+      ogTitle:
+        "rindexer · A lighting-fast multi chain indexing solution written in Rust",
+      ogImage: "https://rindexer.xyz/favicon.png",
+      ogUrl: "https://rindexer.xyz",
+      ogDescription:
+        "Build scalable, efficient, and secure blockchain indexing solutions for modern decentralized applications.",
+    },
+  },
   title: "🦀 rindexer 🦀",
   iconUrl: "/favicon.png",
   ogImageUrl: "/favicon.png",

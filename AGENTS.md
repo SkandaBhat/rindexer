@@ -321,7 +321,7 @@ these as user-facing (changelog entry, ideally additive):
 **Adding a stream sink**
 One file per sink in `core/src/streams/` → wire into `streams/clients.rs`
 (`StreamsClients`) → manifest config in `core/src/manifest/stream.rs` → docs page in
-`start-building/streams/` + `vocs.config.tsx` sidebar → changelog.
+`start-building/streams/` + `vocs.config.ts` sidebar → changelog.
 
 **Adding a chat/alert provider**
 `core/src/chat/<provider>.rs` → wire into `chat/clients.rs` → manifest config in
@@ -382,7 +382,7 @@ Rules:
   `native-transfers.mdx`, `top-level-fields.mdx`). Stream configs →
   `start-building/streams/`, chat configs → `start-building/chatbots/`, custom tables →
   `start-building/tables/`, CLI flags → `references/cli.mdx`.
-- **New pages must be added to the `sidebar` array in `documentation/vocs.config.tsx`**
+- **New pages must be added to the `sidebar` array in `documentation/vocs.config.ts`**
   — there is no auto-discovery.
 - No CI job builds or lints the docs, so breakage ships silently unless you run
   `npm run build` yourself.
@@ -419,7 +419,7 @@ section on the release branch.
 - The expected PR shape, seen consistently in history: **code + tests + docs +
   changelog entry in one PR**. A feature touching the manifest typically changes
   `core/src/manifest/…`, adds/updates tests (`core/tests/` or `e2e-tests/`), adds a
-  docs page or section (+ `vocs.config.tsx` sidebar if a new page), and adds the
+  docs page or section (+ `vocs.config.ts` sidebar if a new page), and adds the
   changelog bullet.
 
 ## Pre-submit checklist

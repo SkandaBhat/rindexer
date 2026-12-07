@@ -42,12 +42,12 @@ jobs:
         run: npm run build
 
       - name: Disable Jekyll
-        run: touch documentation/docs/dist/.nojekyll
+        run: touch documentation/dist/public/.nojekyll
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: documentation/docs/dist
+          path: documentation/dist/public
 
   deploy:
     runs-on: ubuntu-latest
